@@ -7,4 +7,5 @@ dependencies {
   api "org.threeten:threeten-extra"
 
   testImplementation project(":keiko-tck")
+  testImplementation "ch.qos.logback:logback-classic"
 }
