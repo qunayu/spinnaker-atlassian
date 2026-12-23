@@ -201,7 +201,7 @@ class RedisClusterQueue(
               }
             }
           } catch (e: Throwable) {
-            log.error("Caught unhandled exception while retrying unacked message $fingerprint." +
+            log.error("Caught unhandled exception while retrying unacked message $fingerprint. " +
               "Ignoring it and proceeding with the rest of the messages in the unacked queue.", e)
             fire(MessageRetryFailed)
           }
